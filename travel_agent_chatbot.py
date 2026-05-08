@@ -9,7 +9,7 @@ import os
 # API KEY
 # ==========================================
 
-os.environ["OPENAI_API_KEY"] = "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"
+os.environ["OPENAI_API_KEY"] = "sk-xxx"
 
 
 # ==========================================
